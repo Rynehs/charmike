@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loan Plans</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/sidebar.css" />
+</head>
+<body>
+  <!-- Mobile hamburger -->
+<button class="nav-toggle" id="navToggle" aria-label="Open menu">
+  <span></span><span></span><span></span>
+</button>
+
+<!-- Mobile overlay -->
+<div class="nav-overlay" id="navOverlay"></div>
+
+<!-- Mobile sidebar -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-logo">
+      <div class="sidebar-badge">
+        <img src="images/Charmike_logo.png" alt="Charmike" />
+      </div>
+      <div class="sidebar-brand-text">
+        <strong>Charmike</strong>
+        <span>Investments Limited</span>
+      </div>
+    </div>
+    <button class="sidebar-close" id="sidebarClose" aria-label="Close">✕</button>
+  </div>
+
+  <nav id="sidebarNav" class="sidebar-nav"></nav>
+
+  <div class="sidebar-footer">
+    <div class="sidebar-user">
+      <p id="sidebarUserName">Loading...</p>
+      <span id="sidebarUserRole"></span>
+    </div>
+    <button id="logoutBtn" class="sidebar-logout" type="button">Logout</button>
+  </div>
+</aside>
+  <main class="page-shell">
+    <header>
+      <h1>Loan Plans</h1>
+      <p id="loanPlansWelcome">Loading profile...</p>
+
+      <nav>
+        <a href="dashboard-admin.html">Dashboard</a>
+        <a href="clients.html">Clients</a>
+        <a href="payments.html">Payments</a>
+        <a href="loan-plans.html">Loan Plans</a>
+        <a href="agents.html">Agents</a>
+        <button id="logoutBtn" type="button">Logout</button>
+      </nav>
+    </header>
+
+    <section class="section">
+      <h2 id="loanPlanFormTitle">Add Loan Plan</h2>
+      <p id="loanPlanFormState"></p>
+
+      <form id="loanPlanForm" class="card">
+        <input type="hidden" id="loanPlanId" />
+
+        <div class="form-grid">
+          <div>
+            <label for="planName">Plan Name</label>
+            <input id="planName" type="text" required />
+          </div>
+
+          <div>
+            <label for="durationWeeks">Duration (Weeks)</label>
+            <input id="durationWeeks" type="number" min="1" required />
+          </div>
+
+          <div>
+            <label for="interestRate">Interest Rate (%)</label>
+            <input id="interestRate" type="number" min="0" step="0.01" required />
+          </div>
+
+          <div>
+            <label for="isActive">Status</label>
+            <select id="isActive">
+              <option value="true">Active</option>
+              <option value="false">Inactive</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="saveLoanPlanBtn">Save Plan</button>
+          <button type="button" id="cancelEditBtn">Cancel Edit</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="section">
+      <h2>All Loan Plans</h2>
+      <p id="loanPlansState">Loading loan plans...</p>
+      <div id="loanPlansTableWrap"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/loan-plans.js"></script>
+  <script type="module" src="js/sidebar.js"></script>
+</body>
+</html>

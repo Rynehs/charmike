@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reports</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/sidebar.css" />
+</head>
+<body>
+  <!-- Mobile hamburger -->
+<button class="nav-toggle" id="navToggle" aria-label="Open menu">
+  <span></span><span></span><span></span>
+</button>
+
+<!-- Mobile overlay -->
+<div class="nav-overlay" id="navOverlay"></div>
+
+<!-- Mobile sidebar -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-logo">
+      <div class="sidebar-badge">
+        <img src="images/Charmike_logo.png" alt="Charmike" />
+      </div>
+      <div class="sidebar-brand-text">
+        <strong>Charmike</strong>
+        <span>Investments Limited</span>
+      </div>
+    </div>
+    <button class="sidebar-close" id="sidebarClose" aria-label="Close">✕</button>
+  </div>
+
+  <nav id="sidebarNav" class="sidebar-nav"></nav>
+
+  <div class="sidebar-footer">
+    <div class="sidebar-user">
+      <p id="sidebarUserName">Loading...</p>
+      <span id="sidebarUserRole"></span>
+    </div>
+    <button id="logoutBtn" class="sidebar-logout" type="button">Logout</button>
+  </div>
+</aside>
+  <main class="page-shell">
+    <header>
+      <h1>Reports & Exports</h1>
+      <p id="reportsWelcome">Loading profile...</p>
+
+      <nav>
+        <a href="dashboard-admin.html">Dashboard</a>
+        <a href="clients.html">Clients</a>
+        <a href="payments.html">Payments</a>
+        <a href="loan-plans.html">Loan Plans</a>
+        <a href="agents.html">Agents</a>
+        <a href="reports.html">Reports</a>
+        <button id="logoutBtn" type="button">Logout</button>
+      </nav>
+    </header>
+
+    <section class="section">
+      <h2>Export Data</h2>
+      <p>Select a dataset to export as CSV.</p>
+
+      <div class="card" style="display: flex; gap: 12px; flex-wrap: wrap;">
+        <button id="exportClientsBtn">Export Clients</button>
+        <button id="exportLoansBtn">Export Loans</button>
+        <button id="exportPaymentsBtn">Export Payments</button>
+        <button id="exportAgentsBtn">Export Agents</button>
+      </div>
+
+      <p id="reportState"></p>
+    </section>
+  </main>
+
+  <script type="module" src="js/reports.js"></script>
+  <script type="module" src="js/sidebar.js"></script>
+</body>
+</html>

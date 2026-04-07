@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-brand">
+      <div class="auth-brand-inner">
+        <img src="images/Charmike_logo.png" alt="Charmike Logo" class="auth-brand-badge" />
+        <h1>Charmike<br />Investments Limited</h1>
+        <p>Creating Value Together</p>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-card">
+        <h1>Welcome Back</h1>
+        <p>Sign in to manage your collections</p>
+
+        <p id="pageMessage"></p>
+
+        <form id="loginForm">
+          <div>
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+
+          <div>
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" required />
+          </div>
+
+          <button type="submit">Sign In</button>
+        </form>
+
+        <p id="errorBox"></p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

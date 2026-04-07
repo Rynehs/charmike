@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="stylesheet" href="css/sidebar.css" />
+</head>
+
+<body>
+  <!-- Mobile hamburger -->
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Mobile sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="sidebar-badge">
+          <img src="images/Charmike_logo.png" alt="Charmike" />
+        </div>
+        <div class="sidebar-brand-text">
+          <strong>Charmike</strong>
+          <span>Investments Limited</span>
+        </div>
+      </div>
+      <button class="sidebar-close" id="sidebarClose" aria-label="Close">✕</button>
+    </div>
+
+    <nav id="sidebarNav" class="sidebar-nav"></nav>
+
+    <div class="sidebar-footer">
+      <div class="sidebar-user">
+        <p id="sidebarUserName">Loading...</p>
+        <span id="sidebarUserRole"></span>
+      </div>
+      <button id="sidebarLogoutBtn" type="button" class="sidebar-logout">Logout</button>
+    </div>
+  </aside>
+  <main class="page-shell">
+    <header>
+      <h1>Admin Dashboard</h1>
+      <p id="adminWelcome">Loading profile...</p>
+
+      <nav>
+        <a href="dashboard-admin.html">Dashboard</a>
+        <a href="clients.html">Clients</a>
+        <a href="payments.html">Payments</a>
+        <a href="loan-plans.html">Loan Plans</a>
+        <a href="agents.html">Agents</a>
+        <a href="reports.html">Reports</a>
+        <button id="logoutBtn" type="button">Logout</button>
+      </nav>
+    </header>
+
+    <section class="section">
+      <h2>Overview</h2>
+      <div id="adminMetrics" class="metrics-grid">
+        <article class="card">
+          <h3>Total Agents</h3>
+          <p id="totalAgents">--</p>
+        </article>
+
+        <article class="card">
+          <h3>Total Clients</h3>
+          <p id="totalClients">--</p>
+        </article>
+
+        <article class="card">
+          <h3>Active Loans</h3>
+          <p id="totalActiveLoans">--</p>
+        </article>
+
+        <article class="card">
+          <h3>Outstanding Balance</h3>
+          <p id="totalOutstandingBalance">--</p>
+        </article>
+
+        <article class="card">
+          <h3>Pending Clients</h3>
+          <p id="pendingClientsCount">--</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Pending Client Approvals</h2>
+      <p id="pendingClientsState">Loading pending clients...</p>
+      <div id="pendingClientsWrap"></div>
+    </section>
+
+    <section class="section">
+      <h2>Recent Payments</h2>
+      <p id="paymentsState">Loading payments...</p>
+      <div id="recentPayments"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/sidebar.js"></script>
+  <script type="module" src="js/dashboard-admin.js"></script>
+</body>
+
+</html>
